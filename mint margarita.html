@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mint Margarita | Extreme Freshness</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { height: 100vh; overflow: hidden; font-family: 'Montserrat', sans-serif; background: #0c1a10; }
+
+        .mint-wrapper {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Minty Gradient Background */
+            background: radial-gradient(circle at center, #1b4332 0%, #081c15 100%);
+            padding: 20px;
+        }
+
+        .main-card {
+            width: 95%;
+            max-width: 1200px;
+            height: 85vh;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            display: flex;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+
+        /* Animated Mint Glow */
+        .main-card::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(149, 213, 178, 0.1) 0%, transparent 70%);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        /* Left Side: Content */
+        .info-panel {
+            flex: 1;
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            z-index: 5;
+        }
+
+        .category {
+            color: #95d5b2;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-size: 5.5rem;
+            line-height: 0.85;
+            color: #fff;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        h1 span {
+            color: #d8f3dc;
+            -webkit-text-stroke: 1px #95d5b2;
+            color: transparent;
+        }
+
+        p {
+            color: #b7e4c7;
+            line-height: 1.8;
+            margin-bottom: 45px;
+            font-size: 1.1rem;
+            max-width: 420px;
+            font-weight: 300;
+        }
+
+        .chill-btn {
+            padding: 22px 55px;
+            background: #40916c;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 0 25px 0 25px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.5s;
+            width: fit-content;
+            box-shadow: 0 20px 40px rgba(64, 145, 108, 0.3);
+        }
+
+        .chill-btn:hover {
+            background: #d8f3dc;
+            color: #1b4332;
+            transform: scale(1.05) translateY(-5px);
+            border-radius: 25px 0 25px 0;
+        }
+
+        /* Right Side: Image with Clip-path */
+        .visual-panel {
+            flex: 1.3;
+            position: relative;
+            background: #000;
+            clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+            overflow: hidden;
+        }
+
+        .drink-pic {
+            width: 100%;
+            height: 100%;
+            /* Ultra Fresh Mint Margarita Image */
+            background: url('https://mommyandkitchen.com/wp-content/uploads/2022/09/homemade-mint-margarita-scaled.jpg') no-repeat center center/cover;
+            transition: 2s ease-in-out;
+            filter: saturate(1.2);
+        }
+
+        .main-card:hover .drink-pic {
+            transform: scale(1.15) rotate(-2deg);
+        }
+
+        .ice-badge {
+            position: absolute;
+            bottom: 50px;
+            right: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            color: #fff;
+            padding: 25px;
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .ice-badge span {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #95d5b2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mint-wrapper">
+        <div class="main-card">
+            <div class="info-panel">
+                <div class="category">Ice Cold Refreshment</div>
+                <h1>Mint<br><span>Margarita</span></h1>
+                <p>Garmi ka tod, tazgi ka jod. Pudine ki thandak aur lemon ka zesty swaad, jo har sip mein laye ek naya sukoon.</p>
+                <a href="#" class="chill-btn">Chill Now</a>
+            </div>
+
+            <div class="visual-panel">
+                <div class="drink-pic"></div>
+                <div class="ice-badge">
+                    SERVED AT
+                    <span>-4°C</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
